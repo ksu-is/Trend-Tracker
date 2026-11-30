@@ -17,8 +17,8 @@ Develop a Python application that analyzes social media engagement using likes, 
 - [x] Identify top-performing posts
 - [x] Create charts for social media performance
 - [x] Develop a basic Streamlit dashboard
-- [ ] Test application features and fix errors
-- [ ] Make at least six significant code commits
+- [x] Test application features and fix errors
+- [x] Make at least six significant code commits
 
 ## Progress Log
 - Began Sprint 2 and created the project roadmap.
@@ -28,6 +28,7 @@ Develop a Python application that analyzes social media engagement using likes, 
 - Created ranking.py to rank social media posts by engagement rate. Tested the program using three sample posts and successfully identified P003 as the best-performing post with a 13.56% engagement rate.
 - Created visuals.py using Matplotlib to generate a bar chart comparing likes and a line chart showing engagement rates over time. Successfully ran the program and generated both charts in the charts folder.
 - Created app.py using Streamlit to combine CSV loading, engagement calculations, post rankings, and visualizations into one dashboard. Successfully launched the application locally and verified the summary statistics and best-performing post.
+- Completed testing of the TrendTracker application. Verified that the dashboard displays correct engagement statistics, post rankings, and charts. Successfully uploaded a CSV file, tested missing-column validation, and confirmed that the program handles zero impressions without crashing. Completed six significant coding changes during Sprint 2.
 
 ## Reference Project
 https://github.com/VedantMahalle/social-media-analytics
