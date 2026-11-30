@@ -1,0 +1,29 @@
+# TrendTracker — Project Roadmap
+
+## Project Goal
+Develop a Python application that analyzes social media engagement using likes, comments, shares, and post dates.
+
+## Sprint 1 — Planning and Research
+- [x] Select and submit project idea
+- [x] Create GitHub repository
+- [x] Create and commit README.md
+- [x] Evaluate an existing social media analytics Python project
+- [x] Successfully run the example analytics dashboard
+
+## Sprint 2 — Python Development
+- [ ] Create a Python module to load CSV data
+- [ ] Calculate total engagement for each post
+- [ ] Calculate engagement rates using impressions
+- [ ] Identify top-performing posts
+- [ ] Create charts for social media performance
+- [ ] Develop a basic Streamlit dashboard
+- [ ] Test application features and fix errors
+- [ ] Make at least six significant code commits
+
+## Progress Log
+- November 30, 2026: Opened the TrendTracker GitHub repository locally in VS Code and began Sprint 2 planning.
+
+## Reference Project
+https://github.com/VedantMahalle/social-media-analytics
+
+The reference project was evaluated during Sprint 1. TrendTracker will use an original Python implementation.
