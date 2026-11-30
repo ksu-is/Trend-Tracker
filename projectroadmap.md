@@ -11,7 +11,7 @@ Develop a Python application that analyzes social media engagement using likes, 
 - [x] Successfully run the example analytics dashboard
 
 ## Sprint 2 — Python Development
-- [ ] Create a Python module to load CSV data
+- [x] Create a Python module to load CSV data
 - [ ] Calculate total engagement for each post
 - [ ] Calculate engagement rates using impressions
 - [ ] Identify top-performing posts
@@ -21,7 +21,7 @@ Develop a Python application that analyzes social media engagement using likes, 
 - [ ] Make at least six significant code commits
 
 ## Progress Log
-- Opened the TrendTracker GitHub repository locally in VS Code and began Sprint 2 planning.
+- Created data_loader.py to read CSV files using Pandas. Added sample_posts.csv with three example social media posts. Successfully tested the program and verified that the data loads correctly.
 
 ## Reference Project
 https://github.com/VedantMahalle/social-media-analytics
