@@ -21,7 +21,7 @@ Develop a Python application that analyzes social media engagement using likes, 
 - [ ] Make at least six significant code commits
 
 ## Progress Log
-- Created data_loader.py to read CSV files using Pandas. Added sample_posts.csv with three example social media posts. Successfully tested the program and verified that the data loads correctly.
+- Created engagement.py to calculate total engagement by adding likes, comments, and shares. Tested the function using three sample posts and confirmed that all calculations were correct.
 
 ## Reference Project
 https://github.com/VedantMahalle/social-media-analytics
