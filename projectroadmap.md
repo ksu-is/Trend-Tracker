@@ -12,7 +12,7 @@ Develop a Python application that analyzes social media engagement using likes, 
 
 ## Sprint 2 — Python Development
 - [x] Create a Python module to load CSV data
-- [ ] Calculate total engagement for each post
+- [x] Calculate total engagement for each post
 - [ ] Calculate engagement rates using impressions
 - [ ] Identify top-performing posts
 - [ ] Create charts for social media performance
