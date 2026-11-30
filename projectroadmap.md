@@ -15,7 +15,7 @@ Develop a Python application that analyzes social media engagement using likes, 
 - [x] Calculate total engagement for each post
 - [x] Calculate engagement rates using impressions
 - [x] Identify top-performing posts
-- [ ] Create charts for social media performance
+- [x] Create charts for social media performance
 - [ ] Develop a basic Streamlit dashboard
 - [ ] Test application features and fix errors
 - [ ] Make at least six significant code commits
@@ -26,6 +26,7 @@ Develop a Python application that analyzes social media engagement using likes, 
 - Created engagement.py to calculate total engagement. Tested all three posts and confirmed the calculations were correct.
 - Added an engagement rate calculation to engagement.py. The function uses total engagement and impressions to calculate percentages and avoids dividing by zero. Tested the function on three sample posts and confirmed the results.
 - Created ranking.py to rank social media posts by engagement rate. Tested the program using three sample posts and successfully identified P003 as the best-performing post with a 13.56% engagement rate.
+- Created visuals.py using Matplotlib to generate a bar chart comparing likes and a line chart showing engagement rates over time. Successfully ran the program and generated both charts in the charts folder.
 
 ## Reference Project
 https://github.com/VedantMahalle/social-media-analytics
