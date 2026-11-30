@@ -21,7 +21,9 @@ Develop a Python application that analyzes social media engagement using likes, 
 - [ ] Make at least six significant code commits
 
 ## Progress Log
-- Created engagement.py to calculate total engagement by adding likes, comments, and shares. Tested the function using three sample posts and confirmed that all calculations were correct.
+- Began Sprint 2 and created the project roadmap.
+- Created and tested data_loader.py using three sample social media posts.
+- Created engagement.py to calculate total engagement. Tested all three posts and confirmed the calculations were correct.
 
 ## Reference Project
 https://github.com/VedantMahalle/social-media-analytics
