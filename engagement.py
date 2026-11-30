@@ -18,13 +18,35 @@ def calculate_total_engagement(posts):
     return results
 
 
-# Test the engagement calculation
-if __name__ == "__main__":
-    posts = load_data("sample_posts.csv")
+def calculate_engagement_rate(posts):
+    """Calculate engagement rate for each post."""
+
+    # Calculate total engagement first
     results = calculate_total_engagement(posts)
 
-    # Display post IDs and their total engagement
+    # Start with 0% engagement for every post
+    results["engagement_rate"] = 0.0
+
+    # Only calculate rates when impressions are above zero
+    valid = results["impressions"] > 0
+
+    # Calculate engagement rate as a percentage
+    results.loc[valid, "engagement_rate"] = (
+        results.loc[valid, "total_engagement"] /
+        results.loc[valid, "impressions"] * 100
+    ).round(2)
+
+    return results
+
+
+# Test both engagement calculations
+if __name__ == "__main__":
+    posts = load_data("sample_posts.csv")
+
+    results = calculate_engagement_rate(posts)
+
     print(
-        results[["post_id", "total_engagement"]]
-        .to_string(index=False)
+        results[
+            ["post_id", "total_engagement", "engagement_rate"]
+        ].to_string(index=False)
     )
