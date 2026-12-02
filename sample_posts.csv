@@ -1,4 +1,42 @@
 post_id,post_date,caption,likes,comments,shares,impressions
+
 P001,2026-11-01,New product announcement,250,40,15,3000
 P002,2026-11-03,Behind the scenes,420,65,32,4500
 P003,2026-11-05,Weekend giveaway,875,120,90,8000
+P004,2026-09-15,Morning coffee routine,347,74,43,4251
+P005,2026-09-17,Customer success story,584,119,71,3981
+P006,2026-09-19,Quick editing tutorial,1242,189,168,9191
+P007,2026-09-21,Meet our team,1359,215,97,10342
+P008,2026-09-23,Five tips for beginners,671,76,35,12363
+P009,2026-09-25,New arrivals preview,345,60,44,2488
+P010,2026-09-27,Community question of the day,521,64,88,5744
+P011,2026-09-29,How we plan our content,1120,246,120,8143
+P012,2026-10-01,Limited time promotion,455,38,50,3550
+P013,2026-10-03,Favorite workspace setup,684,138,90,7012
+P014,2026-10-05,Before and after results,947,187,83,11760
+P015,2026-10-07,Product feature spotlight,922,120,107,9854
+P016,2026-10-09,Thank you for 1000 followers,1515,203,219,10466
+P017,2026-10-11,Weekly inspiration,1767,229,191,12133
+P018,2026-10-13,Short behind the scenes video,1009,219,108,9180
+P019,2026-10-15,Common questions answered,302,56,44,2715
+P020,2026-10-17,Weekend challenge,1941,331,259,13845
+P021,2026-10-19,How to choose the right product,925,132,65,9335
+P022,2026-10-21,Customer review highlight,503,70,51,4299
+P023,2026-10-23,A day in the studio,830,108,141,11239
+P024,2026-10-25,Three creative ideas,1545,224,158,11280
+P025,2026-10-27,Fall collection teaser,842,96,63,8885
+P026,2026-10-29,Live event announcement,177,36,29,2842
+P027,2026-10-31,Simple productivity tips,1647,204,109,10867
+P028,2026-11-02,Our favorite tools,1376,202,203,13648
+P029,2026-11-04,Poll results recap,1028,212,152,9414
+P030,2026-11-06,Step by step demonstration,731,140,71,7488
+P031,2026-11-08,Monthly highlights,1899,280,188,14039
+P032,2026-11-10,Holiday planning tips,828,163,85,5299
+P033,2026-11-12,Small business spotlight,401,82,35,3353
+P034,2026-11-14,Creator collaboration,719,95,71,5488
+P035,2026-11-16,New tutorial series,141,19,16,2529
+P036,2026-11-18,Follower appreciation post,550,55,31,3660
+P037,2026-11-20,Work in progress update,398,85,51,3031
+P038,2026-11-22,Seasonal product bundle,1094,77,138,12710
+P039,2026-11-24,Community photo roundup,1563,332,162,11709
+P040,2026-11-26,End of month recap,2155,327,219,14104
